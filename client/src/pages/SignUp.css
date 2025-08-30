@@ -1,0 +1,132 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff;
+  color: #111827;
+}
+
+/* ===== Wrapper Split Layout ===== */
+.signup-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ===== Left Panel (Form Section) ===== */
+.signup-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 80px;
+  background: #fff;
+  position: relative;
+}
+
+ 
+
+.signup-form {
+  max-width: 380px;
+  width: 100%;
+}
+
+.signup-form h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.signup-form .subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+/* ===== Form Styling ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.form-group input[disabled] {
+  background: #f9fafb;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* ===== Primary Button ===== */
+.primary-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.primary-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+}
+
+.primary-btn:active {
+  transform: scale(0.98);
+}
+
+/* ===== Error Message ===== */
+.error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* ===== Sign In Text ===== */
+.signin-text {
+  font-size: 13px;
+  margin-top: 20px;
+  text-align: center;
+  color: #374151;
+}
+
+.signin-text a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signin-text a:hover {
+  text-decoration: underline;
+}
